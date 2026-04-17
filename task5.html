@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind CSS Practice</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-gray-50 flex flex-col min-h-screen">
+    <!-- Navigation -->
+    <nav class="bg-blue-600 text-white shadow-lg">
+      <div class="max-w-6xl mx-auto px-4 py-4">
+        <h1 class="text-2xl font-bold">JOJIN Tailwind CSS Practice</h1>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section
+      class="bg-gradient-to-r from-blue-500 to-purple-600 text-white py-20"
+    >
+      <div class="max-w-6xl mx-auto px-4 text-center">
+        <h2 class="text-4xl font-bold mb-4">Welcome to Tailwind CSS</h2>
+        <p class="text-lg mb-6">Learn and practice responsive web design</p>
+        <button
+          class="bg-white text-blue-600 px-6 py-2 rounded-lg font-semibold hover:bg-gray-100"
+        >
+          Get Started
+        </button>
+      </div>
+    </section>
+
+    <!-- Cards Section -->
+    <section class="py-16 px-4 flex-grow">
+      <div class="max-w-6xl mx-auto">
+        <h3 class="text-3xl font-bold text-center mb-12">Features</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Card 1 -->
+          <div
+            class="bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition"
+          >
+            <div class="text-4xl mb-4">🎨</div>
+            <h4 class="text-xl font-bold mb-2">Responsive Design</h4>
+            <p class="text-gray-600">
+              Build responsive layouts with ease using Tailwind's utility
+              classes.
+            </p>
+          </div>
+
+          <!-- Card 2 -->
+          <div
+            class="bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition"
+          >
+            <div class="text-4xl mb-4">⚡</div>
+            <h4 class="text-xl font-bold mb-2">Fast & Efficient</h4>
+            <p class="text-gray-600">
+              Write less CSS and style faster with pre-built utility classes.
+            </p>
+          </div>
+
+          <!-- Card 3 -->
+          <div
+            class="bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition"
+          >
+            <div class="text-4xl mb-4">🚀</div>
+            <h4 class="text-xl font-bold mb-2">Easy to Learn</h4>
+            <p class="text-gray-600">
+              Simple and intuitive syntax makes Tailwind perfect for beginners.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 mt-auto">
+      <div class="max-w-6xl mx-auto px-4">
+        <!-- Divider -->
+        <hr class="border-gray-700 mb-6" />
+
+        <!-- Footer Links -->
+        <div class="flex flex-wrap justify-center gap-6 text-center">
+          <a href="#home" class="hover:text-blue-400 transition">Home</a>
+          <a href="#contact" class="hover:text-blue-400 transition">Contact</a>
+          <a href="#about" class="hover:text-blue-400 transition">About</a>
+          <a href="#help" class="hover:text-blue-400 transition">Help</a>
+          <a href="#privacy" class="hover:text-blue-400 transition"
+            >Privacy Policy</a
+          >
+          <a href="#terms" class="hover:text-blue-400 transition"
+            >Terms and Conditions</a
+          >
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
